@@ -50,7 +50,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <h3 className="text-2xl font-bold text-maroon-dark">सरपंच</h3>
-                  <p className="text-lg text-gray-700 font-semibold">रुपेश सिताराम जाधव</p>
+                  <p className="text-lg text-gray-700 font-semibold">पल्लवीताई उमेशराव कुकडकर</p>
                 </div>
               </div>
               <div className="space-y-4">

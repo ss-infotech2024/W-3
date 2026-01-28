@@ -1,6 +1,9 @@
 import Layout from "@/components/Layout";
-import { ChevronRight, MapPin, Users, Building2, Calendar, Phone, Mail, Home } from "lucide-react";
+import { ChevronRight, MapPin, Users, Building2, Calendar, Phone, Mail, Home, FileText, UserCheck } from "lucide-react";
 import { Link } from "react-router-dom";
+import sachiv from '@/assets/sachiv.jpg';
+import sarpanch from '@/assets/sarpanch.png';
+import upSarpanch from '@/assets/upsarpanch.jpg';      
 
 export default function Index() {
   return (
@@ -27,8 +30,7 @@ export default function Index() {
                   className="bg-gold text-maroon-dark font-bold py-3 px-8 rounded hover:bg-yellow-300 transition-colors flex items-center gap-2"
                 >
                   <Phone className="w-5 h-5" />
-                  
-०२१६३-२९५५७६
+                  ०२१६३-२९५५७६
                 </a>
                 <Link
                   to="/contact"
@@ -53,7 +55,7 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Leadership Section - Corrected Names */}
+      {/* Leadership Section */}
       <section className="py-16 md:py-24 bg-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="text-center mb-12">
@@ -66,26 +68,26 @@ export default function Index() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
-            {/* सरपंच - Corrected Name */}
+            {/* सरपंच */}
             <div className="text-center">
               <div className="w-48 h-48 mx-auto mb-6 overflow-hidden rounded-lg shadow-2xl ring-4 ring-gold/50">
                 <img 
-                  src="/t1.jpg" 
-                  alt="रुपेश सिताराम जाधव - सरपंच"
+                  src={sarpanch}
+                  alt="पल्लवीताई उमेशराव कुकडकर - सरपंच"
                   className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                 />
               </div>
-              <h4 className="text-2xl font-bold text-maroon-dark">रुपेश सिताराम जाधव</h4>
+              <h4 className="text-2xl font-bold text-maroon-dark">पल्लवीताई उमेशराव कुकडकर</h4>
               <p className="text-gold text-xl font-bold mt-2">सरपंच</p>
               <p className="text-gray-600 mt-2">मोबाईल: 8308987907</p>
               <p className="text-gray-500 text-sm mt-1">वासंत किसान उमाटे</p>
             </div>
 
-            {/* उपसरपंच - Corrected Name */}
+            {/* उपसरपंच */}
             <div className="text-center">
               <div className="w-48 h-48 mx-auto mb-6 overflow-hidden rounded-lg shadow-2xl ring-4 ring-blue-500/50">
                 <img 
-                  src="/t2.2.jpg" 
+                  src={upSarpanch}
                   alt="किशोर वसंतराव जाधव - उपसरपंच"
                   className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
                 />
@@ -99,7 +101,123 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Quick Info Cards - Updated with screenshot data */}
+      {/* Secretary Section - ग्रामपंचायत अधिकारी */}
+      <section className="py-16 bg-gradient-to-r from-green-50 to-emerald-50">
+        <div className="max-w-7xl mx-auto px-4 md:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-green-700 font-semibold uppercase tracking-wider mb-2">
+              कार्यालयीन नेतृत्व
+            </h2>
+            <h3 className="text-3xl md:text-4xl font-bold text-green-800">
+              सचिव - ग्रामपंचायत अधिकारी
+            </h3>
+            <p className="text-gray-600 mt-4 max-w-3xl mx-auto">
+              ग्रामपंचायतीच्या दैनंदिन कार्यकारणी, आर्थिक व्यवस्थापन, सरकारी योजनांची अंमलबजावणी 
+              व प्रशासकीय कार्ये पार पाडण्याची जबाबदारी
+            </p>
+          </div>
+          
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
+            {/* Secretary Image & Details */}
+            <div className="lg:col-span-2">
+              <div className="bg-white rounded-2xl shadow-xl p-8">
+                <div className="flex flex-col md:flex-row items-center gap-8">
+                  <div className="w-64 h-64 overflow-hidden rounded-xl shadow-lg">
+                    <img 
+                      src={sachiv} 
+                      alt="वसंत किसन उमाटे - सचिव, ग्रामपंचायत अधिकारी"
+                      className="w-full h-full object-cover transition-transform duration-500 hover:scale-105"
+                    />
+                  </div>
+                  <div className="flex-1">
+                    <div className="inline-flex items-center gap-3 bg-green-100 text-green-800 px-4 py-2 rounded-full mb-4">
+                      <UserCheck className="w-5 h-5" />
+                      <span className="font-semibold">सचिव</span>
+                    </div>
+                    <h4 className="text-3xl font-bold text-green-900 mb-2">
+                      वसंत किसन उमाटे
+                    </h4>
+                    <p className="text-xl font-bold text-green-700 mb-6">
+                      ग्रामपंचायत अधिकारी
+                    </p>
+                    
+                    <div className="space-y-4">
+                      <div className="flex items-start gap-3">
+                        <Phone className="w-5 h-5 text-green-600 mt-1 flex-shrink-0" />
+                        <div>
+                          <p className="font-semibold text-gray-800">संपर्क</p>
+                          <p className="text-gray-600">ग्रामपंचायत कार्यालय: 8308987907</p>
+                        </div>
+                      </div>
+                      
+                      <div className="flex items-start gap-3">
+                        <FileText className="w-5 h-5 text-green-600 mt-1 flex-shrink-0" />
+                        <div>
+                          <p className="font-semibold text-gray-800">कार्यक्षेत्र</p>
+                          <p className="text-gray-600">
+                            ग्रामपंचायतीच्या सर्व प्रशासकीय, आर्थिक व नोंदणी संबंधित कार्ये
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            {/* Secretary Responsibilities */}
+            <div className="space-y-6">
+              <div className="bg-white rounded-xl p-6 shadow-lg">
+                <h5 className="font-bold text-green-800 text-lg mb-4 flex items-center gap-2">
+                  <div className="w-8 h-8 bg-green-100 rounded-lg flex items-center justify-center">
+                    <FileText className="w-4 h-4 text-green-600" />
+                  </div>
+                  प्रमुख जबाबदाऱ्या
+                </h5>
+                <ul className="space-y-3 text-gray-700">
+                  <li className="flex items-start gap-2">
+                    <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <span>ग्रामपंचायत निधी व्यवस्थापन</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <span>सरकारी योजनांची अंमलबजावणी</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <span>नोंदी राखणे व अहवाल तयार करणे</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <div className="w-2 h-2 bg-green-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <span>ग्रामसभा व समित्यांची बैठक आयोजित करणे</span>
+                  </li>
+                </ul>
+              </div>
+              
+              <div className="bg-gradient-to-r from-green-600 to-emerald-600 text-white rounded-xl p-6 shadow-lg">
+                <h5 className="font-bold text-lg mb-4">कार्यालयीन वेळ</h5>
+                <div className="space-y-2">
+                  <div className="flex justify-between">
+                    <span>सोमवार ते शनिवार</span>
+                    <span className="font-bold">सकाळ १०:०० - संध्याकाळ ६:००</span>
+                  </div>
+                  <div className="flex justify-between">
+                    <span>रविवार</span>
+                    <span className="font-bold">सुट्टी</span>
+                  </div>
+                </div>
+                <div className="mt-4 pt-4 border-t border-white/20">
+                  <p className="text-sm opacity-90">
+                    तातडीच्या प्रकरणांसाठी संपर्क करा: ०२१६३-२९५५७६
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Quick Info Cards */}
       <section className="py-16 md:py-24 bg-cream">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-8">
@@ -127,7 +245,7 @@ export default function Index() {
             </div>
           </div>
           
-          {/* Additional Contact Information from Screenshot */}
+          {/* Additional Contact Information */}
           <div className="mt-12 bg-white rounded-2xl p-8 shadow-lg">
             <h4 className="text-2xl font-bold text-maroon-dark text-center mb-6">
               अतिरिक्त संपर्क माहिती
@@ -153,7 +271,7 @@ export default function Index() {
         </div>
       </section>
 
-      {/* Village Statistics - Updated Numbers */}
+      {/* Village Statistics */}
       <section className="py-16 md:py-24 bg-maroon-light text-white">
         <div className="max-w-7xl mx-auto px-4 md:px-8">
           <div className="text-center mb-12">
@@ -219,7 +337,7 @@ export default function Index() {
           </div>
         </div>
       </section>
-
+ś
       {/* Final CTA */}
       <section className="py-16 bg-maroon-dark text-white text-center">
         <div className="max-w-4xl mx-auto px-4">
@@ -247,6 +365,7 @@ export default function Index() {
           <div className="mt-8 text-white/80">
             <p>कार्यालयीन वेळ: सोमवार ते शनिवार, सकाळ १०:०० ते संध्याकाळ ६:००</p>
           </div>
+          
         </div>
       </section>
     </Layout>

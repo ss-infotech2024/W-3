@@ -270,7 +270,7 @@ export default function Schemes() {
                 <div className="text-center md:text-left">
                   <h4 className="text-xl font-bold mb-2">योजना मंजुरीसाठी संपर्क</h4>
                   <p className="text-white/90">
-                    सरपंच: <strong className="text-gold">रुपेश सिताराम जाधव</strong><br />
+                    सरपंच: <strong className="text-gold">पल्लवीताई उमेशराव कुकडकर</strong><br />
                     मोबाईल: <strong className="text-gold">८३०८९८७९०७</strong>
                   </p>
                 </div>

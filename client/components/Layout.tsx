@@ -218,7 +218,18 @@ export default function Layout({ children }: LayoutProps) {
         {/* Bottom Copyright Bar */}
         <div className="bg-black/30 py-5 border-t border-gold/30 text-center text-sm">
           <p>© २०२५ कान्होलीबारा ग्रामपंचायत | सर्व हक्क राखीव</p>
-          <p className="mt-2 text-gold">Developed with love by Local Team</p>
+      <p className="mt-2 text-gold">
+  Design & Developed by{" "}
+  <a
+    href="https://ssinfotech.co"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="font-semibold hover:underline"
+  >
+    SS Infotech
+  </a>
+</p>
+
         </div>
       </footer>
     </div>

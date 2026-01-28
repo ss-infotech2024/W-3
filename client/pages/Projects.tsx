@@ -279,7 +279,7 @@ export default function Projects() {
               <div className="text-center">
                 <div className="inline-block bg-white/10 backdrop-blur rounded-xl p-6 border border-white/20">
                   <p className="text-gold font-bold text-lg mb-2">सरपंच</p>
-                  <p className="font-bold text-xl mb-1">रुपेश सिताराम जाधव</p>
+                  <p className="font-bold text-xl mb-1">पल्लवीताई उमेशराव कुकडकर</p>
                   <p className="text-white/90">मोबाईल: ८३०८९८७९०७</p>
                   <div className="mt-4 pt-4 border-t border-white/20">
                     <p className="text-sm text-white/80">प्रकल्प मंजुरीसाठी संपर्क</p>

@@ -63,7 +63,7 @@ export default function About() {
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-2">
                     <p className="font-semibold text-gray-800">सरपंच:</p>
-                    <p className="text-lg text-maroon-dark font-bold">रुपेश सिताराम जाधव</p>
+                    <p className="text-lg text-maroon-dark font-bold">पल्लवीताई उमेशराव कुकडकर</p>
                     <p className="text-sm text-gray-600">मोबाईल: ८३०८९८७९०७</p>
                   </div>
                   <div className="space-y-2">
